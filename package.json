@@ -1,0 +1,33 @@
+{
+	"name": "redis-demo",
+	"version": "1.0.0",
+	"main": "index.js",
+	"scripts": {
+		"dev": "ts-node-dev --respawn --transpile-only src/main.ts",
+		"build": "tsc"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"description": "",
+	"dependencies": {
+		"bullmq": "^5.66.4",
+		"chalk": "latest",
+		"cors": "latest",
+		"dotenv": "latest",
+		"express": "latest",
+		"inquirer": "latest",
+		"ioredis": "^5.8.2",
+		"mongoose": "latest",
+		"morgan": "latest",
+		"redis": "^5.10.0"
+	},
+	"devDependencies": {
+		"@types/cors": "latest",
+		"@types/express": "latest",
+		"@types/morgan": "latest",
+		"@types/node": "latest",
+		"ts-node-dev": "latest",
+		"typescript": "latest"
+	}
+}
